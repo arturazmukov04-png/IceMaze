@@ -1,0 +1,11 @@
+name: IceMaze
+version: 1.0.0
+main: ru.smp.icemaze.IceMazePlugin
+api-version: '1.21'
+commands:
+  icemaze:
+    usage: "/icemaze <x> <y> <z> <время> | stop | setreward"
+    permission: icemaze.admin
+permissions:
+  icemaze.admin:
+    default: op
